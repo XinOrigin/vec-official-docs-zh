@@ -7,7 +7,7 @@
 
 官网页面涵盖 10 余个分散子页面（Tasks 三个子页、Data 9 张榜单配额、Evaluation 双曲 Skill 缩放与校准锚点、P3 验证集 Opt-in 不可逆规则、Agent 赛道证据锁定规范与 `$112,000` 奖项细则）。本仓库提供：
 1. **逐页对照的结构化中文完整伴读文档**（精确保留英文官方字段名、文件名、SHA-256 校验和、公式与限制数字，避免直译失真）；
-2. **生物信息与 3D 胚胎发育中英术语双语词典（50+ 词条）**；
+2. **生物信息与 3D 胚胎发育中英术语双语词典（30+ 词条）**；
 3. **离线可验证的 Python 参考表与双曲 Skill 计算模块**（`vec_docs_zh/reference.py` + `pytest` 单测覆盖全部 9 张榜单契约与 5 张验证榜锚点）。
 
 ## 文档导航 / Documentation Map
@@ -38,7 +38,8 @@ pytest -v
 
 <p>
   本项目的 AI API 支持由
-  <a href="https://tokeness.ai">
+  <a href="https://tokeness.ai" target="_blank" rel="noopener">
+    <img src="https://docs.tokeness.ai/logo.svg" alt="Tokeness" height="20" style="vertical-align: middle;" />
     Tokeness.ai
   </a>
   赞助提供。
