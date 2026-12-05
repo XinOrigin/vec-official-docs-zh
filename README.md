@@ -33,3 +33,13 @@ pytest -v
 
 - 本项目为社区非官方中文伴读与工程参考，所有权威条款、截止日期与数据集解释均以 [virtualembryo.ai/challenge](https://virtualembryo.ai/challenge) 英文原页为准。
 - 挑战赛数据集由 UCSD **Dr. Qingquan Zhang 与 Dr. Neil Chi** 团队构建，赛外复用与发表须按官方要求事先取得许可并规范致谢。
+
+## 社区算力与 AI 公益支持 / Community AI Support
+
+<p>
+  本项目的 AI API 支持由
+  <a href="https://tokeness.ai">
+    Tokeness.ai
+  </a>
+  赞助提供。
+</p>
